@@ -29,6 +29,19 @@ Lightweight, minimalist Minecraft launcher written **100% in Rust** with **egui*
 [![License](https://img.shields.io/badge/license-MIT-18181B?style=flat-square)](https://github.com/Igor590/ezylauncher/blob/main/LICENSE)
 [![Rust](https://img.shields.io/badge/Rust-100%25-18181B?style=flat-square&logo=rust&logoColor=FF2A2A)](https://github.com/Igor590/ezylauncher)
 
+### [Rustbench](https://github.com/Igor590/rustbench)
+
+<a href="https://github.com/Igor590/rustbench">
+  <img src="https://raw.githubusercontent.com/Igor590/rustbench/main/docs/screenshots/editor.png" alt="Rustbench — native Rust rebuild of Blockbench with CPM support" width="100%" />
+</a>
+
+Native Rust rebuild of **Blockbench** focused on speed and on full **Customizable Player Models (CPM)** plugin support — **egui + wgpu**, no Electron. Imports, edits, previews and exports `.cpmproject` and `.bbmodel` with every CPM property, animation and extra file preserved. A 77-cube CPM project loads in **~2.7 ms** and exports in **~1.7 ms**; the viewport holds **144 FPS** with a **0.6 ms** mesh rebuild.
+
+[![License](https://img.shields.io/badge/license-MIT-18181B?style=flat-square)](https://github.com/Igor590/rustbench/blob/main/LICENSE)
+[![Rust](https://img.shields.io/badge/Rust-100%25-18181B?style=flat-square&logo=rust&logoColor=FF2A2A)](https://github.com/Igor590/rustbench)
+[![egui + wgpu](https://img.shields.io/badge/UI-egui%20%2B%20wgpu-18181B?style=flat-square&logo=rust&logoColor=FF2A2A)](https://github.com/Igor590/rustbench)
+[![CPM](https://img.shields.io/badge/format-CPM%20.cpmproject-18181B?style=flat-square)](https://github.com/Igor590/rustbench)
+
 **[Ezy Discord Tunneling](https://github.com/Igor590/Ezy-Discord-Tunneling)** — Routes Discord traffic through a WireGuard tunnel on Windows. C# / WinForms with the sing-box engine, installer, system tray mode and auto-start.
 
 **[Squad 44 — Financing System](https://github.com/Igor590/Squad-44-Bradesco)** — Full-stack financing system with a Java 17 + Spring Boot REST API (Spring Security, JPA, Flyway) and an integrated React/Vite frontend.
