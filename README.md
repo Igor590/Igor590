@@ -3,14 +3,14 @@
 </div>
 
 <p align="center">
-  <a href="#pt">🇧🇷 Português</a>
+  <a href="#pt"><img src="assets/flags/br.svg" width="24" alt="Brasil" /> Português</a>
   &nbsp;·&nbsp;
-  <a href="#en">🇺🇸 English</a>
+  <a href="#en"><img src="assets/flags/us.svg" width="24" alt="USA" /> English</a>
 </p>
 
 <a name="pt"></a>
 
-## 🇧🇷 Português
+## <img src="assets/flags/br.svg" width="28" alt="" /> Português
 
 E aí, sou o **ezy** — dev que gosta de transformar ideia em coisa que funciona: ferramentas para desktop, sistemas full-stack, scripts e experimentos na web. Modo escuro por padrão, detalhes em vermelho por escolha.
 
@@ -74,7 +74,7 @@ Sistema de financiamentos full-stack: API REST com Spring Security, JPA e Flyway
 
 <a name="en"></a>
 
-## 🇺🇸 English
+## <img src="assets/flags/us.svg" width="28" alt="" /> English
 
 Hey, I'm **ezy** — a developer who likes turning ideas into working things: desktop tools, full-stack systems, scripts and the occasional web experiment. Dark mode by default, red accents by choice.
 
