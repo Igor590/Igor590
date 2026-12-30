@@ -32,7 +32,7 @@ Lightweight, minimalist Minecraft launcher written **100% in Rust** with **egui*
 ### [Rustbench](https://github.com/Igor590/rustbench)
 
 <a href="https://github.com/Igor590/rustbench">
-  <img src="https://raw.githubusercontent.com/Igor590/rustbench/main/docs/screenshots/editor.png?v=2" alt="Rustbench - native Rust rebuild of Blockbench with CPM support, editing the red - BASE model" width="100%" />
+  <img src="https://raw.githubusercontent.com/Igor590/rustbench/main/docs/screenshots/red-base/editor.png" alt="Rustbench - native Rust rebuild of Blockbench with CPM support, editing the red - BASE model" width="100%" />
 </a>
 
 Native Rust rebuild of **Blockbench** focused on speed and on full **Customizable Player Models (CPM)** plugin support — **egui 0.38 + wgpu 30**, no Electron. Imports, edits, previews and exports `.cpmproject` and `.bbmodel` with every CPM property, animation and extra file preserved. The featured **`red - BASE`** model (133 cubes, 139 groups, 512x512 skin) loads in **~5.8 ms** and exports in **~2.9 ms**; the viewport holds **144 FPS** with a **~1.3 ms** mesh rebuild.
