@@ -12,7 +12,7 @@
 
 ## <img src="assets/flags/br.svg" width="28" alt="" /> Português
 
-E aí, sou o **ezy** — dev que gosta de transformar ideia em coisa que funciona: ferramentas para desktop, sistemas full-stack, scripts e experimentos na web. Modo escuro por padrão, detalhes em vermelho por escolha.
+E aí, sou o **ezy** — dev que gosta de transformar ideia em coisa que funciona: ferramentas para desktop, sistemas full-stack, scripts e experimentos na web.
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -68,7 +68,7 @@ Sistema de financiamentos full-stack: API REST com Spring Security, JPA e Flyway
   <a href="https://github.com/Igor590"><img src="https://img.shields.io/badge/GitHub-Igor590-18181B?style=for-the-badge&logo=github&logoColor=FF2A2A" alt="GitHub: Igor590" /></a>
 </div>
 
-<p align="center"><sub>ezy.xyz — feito no escuro, entregue em vermelho.</sub></p>
+<p align="center"><sub>ezy.xyz</sub></p>
 
 <br/>
 
@@ -76,7 +76,7 @@ Sistema de financiamentos full-stack: API REST com Spring Security, JPA e Flyway
 
 ## <img src="assets/flags/us.svg" width="28" alt="" /> English
 
-Hey, I'm **ezy** — a developer who likes turning ideas into working things: desktop tools, full-stack systems, scripts and the occasional web experiment. Dark mode by default, red accents by choice.
+Hey, I'm **ezy** — a developer who likes turning ideas into working things: desktop tools, full-stack systems, scripts and the occasional web experiment.
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -132,4 +132,4 @@ Full-stack financing system: REST API with Spring Security, JPA and Flyway, plus
   <a href="https://github.com/Igor590"><img src="https://img.shields.io/badge/GitHub-Igor590-18181B?style=for-the-badge&logo=github&logoColor=FF2A2A" alt="GitHub: Igor590" /></a>
 </div>
 
-<p align="center"><sub>ezy.xyz — built in the dark, shipped in red.</sub></p>
+<p align="center"><sub>ezy.xyz</sub></p>
