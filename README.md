@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="ezy — developer" width="100%" />
+  <img src="assets/banner-v2.svg" alt="ezy — developer" width="100%" />
 </div>
 
 <p align="center">
