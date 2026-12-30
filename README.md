@@ -32,10 +32,10 @@ Lightweight, minimalist Minecraft launcher written **100% in Rust** with **egui*
 ### [Rustbench](https://github.com/Igor590/rustbench)
 
 <a href="https://github.com/Igor590/rustbench">
-  <img src="https://raw.githubusercontent.com/Igor590/rustbench/main/docs/screenshots/editor.png" alt="Rustbench — native Rust rebuild of Blockbench with CPM support" width="100%" />
+  <img src="https://raw.githubusercontent.com/Igor590/rustbench/main/docs/screenshots/editor.png?v=2" alt="Rustbench - native Rust rebuild of Blockbench with CPM support, editing the red - BASE model" width="100%" />
 </a>
 
-Native Rust rebuild of **Blockbench** focused on speed and on full **Customizable Player Models (CPM)** plugin support — **egui + wgpu**, no Electron. Imports, edits, previews and exports `.cpmproject` and `.bbmodel` with every CPM property, animation and extra file preserved. A 77-cube CPM project loads in **~2.7 ms** and exports in **~1.7 ms**; the viewport holds **144 FPS** with a **0.6 ms** mesh rebuild.
+Native Rust rebuild of **Blockbench** focused on speed and on full **Customizable Player Models (CPM)** plugin support — **egui 0.38 + wgpu 30**, no Electron. Imports, edits, previews and exports `.cpmproject` and `.bbmodel` with every CPM property, animation and extra file preserved. The featured **`red - BASE`** model (133 cubes, 139 groups, 512x512 skin) loads in **~5.8 ms** and exports in **~2.9 ms**; the viewport holds **144 FPS** with a **~1.3 ms** mesh rebuild.
 
 [![License](https://img.shields.io/badge/license-MIT-18181B?style=flat-square)](https://github.com/Igor590/rustbench/blob/main/LICENSE)
 [![Rust](https://img.shields.io/badge/Rust-100%25-18181B?style=flat-square&logo=rust&logoColor=FF2A2A)](https://github.com/Igor590/rustbench)
@@ -50,8 +50,8 @@ Native Rust rebuild of **Blockbench** focused on speed and on full **Customizabl
 
 ![Stack](https://skillicons.dev/icons?i=rust,cs,java,cpp,js,ts,lua,react,vite,spring,git,github&theme=dark)
 
-![Rust](https://img.shields.io/badge/Rust-2021-18181B?style=flat-square&logo=rust&logoColor=FF2A2A)
-![egui](https://img.shields.io/badge/UI-egui%200.31-18181B?style=flat-square&logo=rust&logoColor=FF2A2A)
+![Rust](https://img.shields.io/badge/Rust-2024-18181B?style=flat-square&logo=rust&logoColor=FF2A2A)
+![egui](https://img.shields.io/badge/UI-egui%200.38%20%2B%20wgpu%2030-18181B?style=flat-square&logo=rust&logoColor=FF2A2A)
 ![C#](https://img.shields.io/badge/C%23-WinForms-18181B?style=flat-square&logo=dotnet&logoColor=FF2A2A)
 ![Java](https://img.shields.io/badge/Java%2017-Spring%20Boot-18181B?style=flat-square&logo=springboot&logoColor=FF2A2A)
 ![React](https://img.shields.io/badge/React-Vite-18181B?style=flat-square&logo=react&logoColor=FF2A2A)
