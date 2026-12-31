@@ -32,16 +32,18 @@ Lightweight, minimalist Minecraft launcher written **100% in Rust** with **egui*
 ### [Rustbench](https://github.com/Igor590/rustbench)
 
 <a href="https://github.com/Igor590/rustbench">
-  <img src="https://raw.githubusercontent.com/Igor590/rustbench/main/docs/screenshots/editor.png" alt="Rustbench - native Rust rebuild of Blockbench with CPM support, editing the red - BASE model" width="100%" />
+  <img src="https://raw.githubusercontent.com/Igor590/rustbench/main/docs/screenshots/ezy/editor.png" alt="Rustbench - native Rust rebuild of Blockbench with CPM support, editing the ezy_Model model" width="100%" />
 </a>
 
-Native Rust rebuild of **Blockbench** with a Blockbench-style interface (same dark palette, fonts, layout and menu structure) — focused on speed and on full **Customizable Player Models (CPM)** plugin support, built with **egui 0.38 + wgpu 30** and no Electron. Edit / Paint / Animate modes, outliner with multi-select, properties tabs, UV and paint canvases, and a timeline with CPM keyframe editing. Imports, edits, previews and exports `.cpmproject` and `.bbmodel` with every CPM property, animation and extra file preserved. The featured **`red - BASE`** model (133 cubes, 139 groups, 512x512 skin) loads in **~5.9 ms** and exports in **~3.0 ms**; the viewport holds **144 FPS** with a **~1.3 ms** mesh rebuild, in a single **~18 MB** executable.
+Native Rust rebuild of **Blockbench** with a Blockbench-style interface (same dark palette, fonts, layout and menu structure) — focused on speed and on full **Customizable Player Models (CPM)** plugin support, built with **egui 0.38 + wgpu 30** and no Electron. Edit / Paint / Animate modes, outliner with multi-select, properties tabs, UV and paint canvases, a timeline with CPM keyframe editing and all seven CPM animation interpolators, CPM extrude slab rendering, and texture atlas packing. Imports, edits, previews and exports `.cpmproject` and `.bbmodel` with every CPM property, animation and extra file preserved, plus OBJ/MTL/PNG, binary STL, glTF 2.0, Java Block/Item and Bedrock geometry exports from the File menu or the `--export` CLI.
+
+Two real models ship as fixtures: **`red - BASE`** (133 cubes, 139 groups, 0 animations) imports in **~5.6 ms** and exports in **~2.8 ms**; the animated **`ezy_Model`** (100 cubes, 106 groups, 14 CPM animations, 4096x4096 UV over a 512x512 skin) imports in **~6.4 ms** and exports in **~3.3 ms** (medians of 300 runs). The viewport holds **144 FPS** with a **~1.3 ms** mesh rebuild, in a single **~18.5 MB** executable.
 
 [![License](https://img.shields.io/badge/license-MIT-18181B?style=flat-square)](https://github.com/Igor590/rustbench/blob/main/LICENSE)
 [![Rust](https://img.shields.io/badge/Rust-100%25-18181B?style=flat-square&logo=rust&logoColor=FF2A2A)](https://github.com/Igor590/rustbench)
 [![egui + wgpu](https://img.shields.io/badge/UI-egui%20%2B%20wgpu-18181B?style=flat-square&logo=rust&logoColor=FF2A2A)](https://github.com/Igor590/rustbench)
 [![CPM](https://img.shields.io/badge/format-CPM%20.cpmproject-18181B?style=flat-square)](https://github.com/Igor590/rustbench)
-[![Tests](https://img.shields.io/badge/tests-32%20passing-18181B?style=flat-square)](https://github.com/Igor590/rustbench)
+[![Tests](https://img.shields.io/badge/tests-48%20passing-18181B?style=flat-square)](https://github.com/Igor590/rustbench)
 
 **[Ezy Discord Tunneling](https://github.com/Igor590/Ezy-Discord-Tunneling)** — Routes Discord traffic through a WireGuard tunnel on Windows. C# / WinForms with the sing-box engine, installer, system tray mode and auto-start.
 
