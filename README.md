@@ -32,15 +32,10 @@ Lightweight, minimalist Minecraft launcher written **100% in Rust** with **egui*
 ### [Rustbench](https://github.com/Igor590/rustbench)
 
 <a href="https://github.com/Igor590/rustbench">
-  <img src="https://raw.githubusercontent.com/Igor590/rustbench/main/docs/screenshots/red-base/editor.png" alt="Rustbench - native Rust rebuild of Blockbench with CPM support, editing the red - BASE model" width="100%" />
+  <img src="https://raw.githubusercontent.com/Igor590/rustbench/main/docs/screenshots/editor.png" alt="Rustbench - native Rust rebuild of Blockbench with CPM support, editing the red - BASE model" width="100%" />
 </a>
 
 Native Rust rebuild of **Blockbench** with a Blockbench-style interface (same dark palette, fonts, layout and menu structure) — focused on speed and on full **Customizable Player Models (CPM)** plugin support, built with **egui 0.38 + wgpu 30** and no Electron. Edit / Paint / Animate modes, outliner with multi-select, properties tabs, UV and paint canvases, and a timeline with CPM keyframe editing. Imports, edits, previews and exports `.cpmproject` and `.bbmodel` with every CPM property, animation and extra file preserved. The featured **`red - BASE`** model (133 cubes, 139 groups, 512x512 skin) loads in **~5.9 ms** and exports in **~3.0 ms**; the viewport holds **144 FPS** with a **~1.3 ms** mesh rebuild, in a single **~18 MB** executable.
-
-<p>
-  <img src="https://raw.githubusercontent.com/Igor590/rustbench/main/docs/screenshots/red-base/paint.png" width="49%" alt="Rustbench Paint mode with texture canvas and brush tools" />
-  <img src="https://raw.githubusercontent.com/Igor590/rustbench/main/docs/screenshots/red-base/animate.png" width="49%" alt="Rustbench Animate mode with timeline and keyframe inspector" />
-</p>
 
 [![License](https://img.shields.io/badge/license-MIT-18181B?style=flat-square)](https://github.com/Igor590/rustbench/blob/main/LICENSE)
 [![Rust](https://img.shields.io/badge/Rust-100%25-18181B?style=flat-square&logo=rust&logoColor=FF2A2A)](https://github.com/Igor590/rustbench)
